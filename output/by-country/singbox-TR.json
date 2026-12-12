@@ -4,24 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "b2f3fet.tr2.safetunn.shop",
-      "server_port": 443,
-      "uuid": "d3f69409-2298-4d9f-adf1-c90812f0bffa",
-      "tls": {
-        "enabled": true,
-        "server_name": "b2f3fet.tr2.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE",
-          "short_id": "246659a22149b0bf"
-        }
-      }
+      "server": "155.103.70.195",
+      "server_port": 26779,
+      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
+      "security": "auto"
     },
     {
       "type": "shadowsocks",
@@ -29,7 +17,7 @@
       "server": "45.92.219.110",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
-      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
     },
     {
       "type": "selector",
