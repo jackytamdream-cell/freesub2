@@ -12,12 +12,30 @@
       "security": "auto"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "45.92.219.110",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+      "server": "95.129.232.184",
+      "server_port": 443,
+      "uuid": "749f5705-2df3-4c3f-aee4-16dbf9c9d42e",
+      "tls": {
+        "enabled": true,
+        "server_name": "global.prem-ai.shop",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444",
+        "headers": {
+          "Host": "global.prem-ai.shop"
+        }
+      }
     },
     {
       "type": "selector",

@@ -4,22 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
-      "server": "170.114.45.6",
-      "server_port": 443,
-      "password": "4d14d439-4f2e-4b71-a0e2-b49ed44c9396",
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe",
+      "server": "196.198.111.206",
+      "server_port": 8443,
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "support.nathaya.web.id",
+        "server_name": "6b128932-v4.cervantes.org.uk",
         "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/trojan-ws",
-        "headers": {
-          "Host": "id2.nathaya.web.id"
-        }
       }
     },
     {
@@ -27,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
